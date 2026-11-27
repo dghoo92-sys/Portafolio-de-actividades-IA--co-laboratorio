@@ -2905,6 +2905,110 @@ export default function App() {
             </div>
           </div>
         </section>
+
+        {/* SECCIÓN 8 — RÚBRICA DE EVALUACIÓN (GENIALLY INCRUSTADO) */}
+        <section
+          id="rubrica-evaluacion"
+          className="relative py-20 sm:py-24 bg-[#FFF0DE]/75 border-t border-[#3E3028]/10 overflow-x-clip"
+        >
+          <div className="relative z-10 max-w-[1220px] mx-auto px-5 sm:px-8 space-y-10">
+            <div className="max-w-3xl mx-auto text-center space-y-3">
+              <p className="relative inline-block pb-2 font-serif text-xl sm:text-2xl font-bold italic uppercase tracking-wide text-[#F57923]">
+                Rúbrica de evaluación
+                <HandDrawnUnderline className="absolute bottom-0 left-0 w-full h-3" />
+              </p>
+              <h2 className="font-serif text-[clamp(1.95rem,3.2vw,2.85rem)] font-bold leading-tight text-[#3E3028]">
+                Rúbrica de evaluación del portafolio
+              </h2>
+              <p className="text-sm sm:text-base text-[#6C584C] leading-relaxed">
+                Explora de forma interactiva los criterios, niveles de desempeño e indicadores de evaluación en Genially.
+              </p>
+            </div>
+
+            <div className="rounded-3xl bg-[#FAF7F0] border border-[#F7C99D] p-4 sm:p-6 shadow-md space-y-4">
+              <div className="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-[#3E3028]/10">
+                <div>
+                  <p className="text-[11px] font-bold uppercase tracking-wider text-[#F57923]">
+                    Recurso interactivo · Genially
+                  </p>
+                  <p className="font-serif text-base sm:text-lg font-bold text-[#3E3028]">
+                    Rúbrica de evaluación
+                  </p>
+                </div>
+                <a
+                  href="https://view.genially.com/6b09f9dddcf701854ea2195d"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-full bg-[#F57923] hover:bg-[#DF6613] text-[#FAF7F0] text-xs font-semibold px-4 py-2 transition-colors shadow-xs"
+                >
+                  Abrir en Genially
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+              </div>
+
+              <div className="overflow-hidden rounded-2xl border border-[#3E3028]/12 bg-white aspect-[16/9]">
+                <iframe
+                  src="https://view.genially.com/6b09f9dddcf701854ea2195d"
+                  title="Rúbrica de evaluación — Genially interactivo"
+                  allow="fullscreen"
+                  allowFullScreen
+                  loading="lazy"
+                  className="w-full h-full border-0"
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* SECCIÓN 9 — LISTA DE CHEQUEO */}
+        <section
+          id="lista-chequeo"
+          className="relative py-20 sm:py-24 bg-[#FAF7F0] border-t border-[#3E3028]/10 overflow-x-clip"
+        >
+          <div className="relative z-10 max-w-[1140px] mx-auto px-5 sm:px-8 space-y-10">
+            <div className="max-w-3xl mx-auto text-center space-y-3">
+              <p className="relative inline-block pb-2 font-serif text-xl sm:text-2xl font-bold italic uppercase tracking-wide text-[#F57923]">
+                Lista de chequeo
+                <HandDrawnUnderline className="absolute bottom-0 left-0 w-full h-3" />
+              </p>
+              <h2 className="font-serif text-[clamp(1.95rem,3.2vw,2.85rem)] font-bold leading-tight text-[#3E3028]">
+                Lista de chequeo del portafolio
+              </h2>
+              <p className="text-sm sm:text-base text-[#6C584C] leading-relaxed">
+                Consulta y verifica cada criterio y evidencia requerida del proceso en el documento institucional de seguimiento.
+              </p>
+            </div>
+
+            <div className="max-w-3xl mx-auto rounded-3xl bg-[#FFF0DE] border border-[#F7C99D] p-6 sm:p-8 shadow-md flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+              <div className="flex items-start gap-4">
+                <div className="w-12 h-12 rounded-2xl bg-[#FAF7F0] border border-[#F7C99D] text-[#F57923] flex items-center justify-center shrink-0 shadow-xs">
+                  <FileText className="w-6 h-6" />
+                </div>
+                <div className="space-y-1.5">
+                  <p className="text-[11px] font-bold uppercase tracking-wider text-[#F57923]">
+                    Documento institucional · SharePoint Word
+                  </p>
+                  <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#3E3028] leading-snug">
+                    Lista de chequeo
+                  </h3>
+                  <p className="text-xs sm:text-sm text-[#6C584C] leading-relaxed">
+                    Accede al documento en línea para revisar y validar los ítems de seguimiento del proyecto.
+                  </p>
+                </div>
+              </div>
+
+              <a
+                href="https://udistritaleduco-my.sharepoint.com/:w:/g/personal/jeghoyosg_udistrital_edu_co/IQBTYHHj3cJ4T4RGF4y3udwlAQNsxpoHigV4UuqnLcOlrYs?rtime=ZyCv39JM30g"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#F57923] hover:bg-[#DF6613] text-[#FAF7F0] text-sm font-semibold px-6 py-3 transition-all duration-200 hover:-translate-y-0.5 shadow-sm shadow-[#F57923]/25 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#3E3028]"
+              >
+                <span>Abrir lista de chequeo</span>
+                <ExternalLink className="w-4 h-4 shrink-0" />
+              </a>
+            </div>
+          </div>
+        </section>
       </main>
 
       {/* QUIET EDITORIAL FOOTER */}
